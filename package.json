@@ -1,0 +1,40 @@
+{
+  "name": "amazon-scrapper",
+  "version": "1.0.0",
+  "description": "Amazon book scraper that extracts book data and stores it in SQLite database",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "scrape": "node scraper.js",
+    "extract": "node extract-urls.js",
+    "view": "node view-database.js",
+    "category": "node view-database.js category",
+    "count": "node view-database.js count",
+    "export": "node view-database.js export",
+    "search": "node view-database.js search",
+    "clear": "node database-manager.js clear",
+    "stats": "node database-manager.js stats",
+    "refresh": "node database-manager.js clear",
+    "install-deps": "npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "amazon",
+    "scraper",
+    "books",
+    "sqlite",
+    "nodejs",
+    "web-scraping"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
